@@ -1,0 +1,117 @@
+/* Reset and Base */
+body {
+  margin: 0;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  background-color: #ffffff;
+  color: #1a1a1a;
+  line-height: 1.7;
+}
+
+/* Header */
+.header {
+  background-color: #00239c;
+  padding: 10px 0;
+}
+
+.nav-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  width: 120px;
+  height: auto;
+}
+
+.nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-left: 25px;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(90deg, #0077ff 0%, #003b8e 100%);
+  color: white;
+  text-align: center;
+  padding: 90px 20px;
+}
+
+.hero h1 {
+  font-size: 2.4rem;
+  font-weight: 600;
+  max-width: 800px;
+  margin: 0 auto 20px;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: 0 auto 30px;
+  font-size: 1.1rem;
+}
+
+.btn {
+  background-color: white;
+  color: #003b8e;
+  padding: 14px 32px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #e5ebf8;
+}
+
+/* Content */
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 50px auto;
+}
+
+.article h2 {
+  color: #003b8e;
+  margin-top: 40px;
+  font-size: 1.6rem;
+}
+
+.article h3 {
+  color: #0057b8;
+  margin-top: 25px;
+  font-size: 1.2rem;
+}
+
+.article a {
+  color: #0057b8;
+  text-decoration: none;
+}
+
+.article a:hover {
+  text-decoration: underline;
+}
+
+.article ul, .article ol {
+  margin-left: 25px;
+}
+
+/* Footer */
+.footer {
+  background-color: #00239c;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+  margin-top: 60px;
+  font-size: 0.9rem;
+}
